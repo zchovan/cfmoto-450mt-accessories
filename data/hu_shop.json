@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-16",
+ "scraped_at": "2026-11-23",
  "source": "https://www.cfmoto-official.hu/hu/motorkerekpar-kiegeszitok",
  "items": [
   {
@@ -423,15 +423,6 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/270035/eghemqdz2brolic-fe4v-812310-1300-0_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/vedorudak/zeeho-front-bumper-assembly-my25-QTg",
-   "category": "vedorudak"
-  },
-  {
-   "name": "Front axle slider 675SR-R",
-   "sku": "6GUV-802700-5601",
-   "price_huf": 23190,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/187572/x1-jpg-mu9bs-1739367163_354x354.jpg",
-   "url": "https://www.cfmoto-official.hu/hu/vedorudak/front-axle-slider-675sr-r",
    "category": "vedorudak"
   },
   {
@@ -954,6 +945,15 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189795/auxmpzaovklwf9s-5cd464f222a02ed1028127f57a9d1957-0_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/hasznos-motoros-cikkek/radiator-guard-250nk-300nk-250-300cl-x189795",
+   "category": "hasznos-motoros-cikkek"
+  },
+  {
+   "name": "Radiator protection 450CL-C",
+   "sku": "6AQV-801300-7100",
+   "price_huf": 16400,
+   "available": "InStock",
+   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/187564/x1-jpg-gzt2i-1739359324_354x354.jpg",
+   "url": "https://www.cfmoto-official.hu/hu/hasznos-motoros-cikkek/radiator-protection-450cl-c",
    "category": "hasznos-motoros-cikkek"
   },
   {
