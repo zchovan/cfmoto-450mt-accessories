@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-30",
+ "scraped_at": "2026-12-07",
  "source": "https://www.cfmoto-official.hu/hu/motorkerekpar-kiegeszitok",
  "items": [
   {
@@ -36,15 +36,6 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189975/d0qmafm7qjnou0s-31e309c54f971eab6fb616bd3efc452f_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/motorkerekpar-tartozekok-hasznos/cfmoto-cup-holder189975",
-   "category": "motorkerekpar-tartozekok-hasznos"
-  },
-  {
-   "name": "CFMOTO 1000MT-X 20mm handlebar riser",
-   "sku": "6WXV-802400-2000",
-   "price_huf": 10060,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/266465/x1-jpg-su2ep-1778843331_354x354.jpg",
-   "url": "https://www.cfmoto-official.hu/hu/motorkerekpar-tartozekok-hasznos/cfmoto-1000-mt-x-20mm-handlebar-riser",
    "category": "motorkerekpar-tartozekok-hasznos"
   },
   {
@@ -234,6 +225,15 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/270018/nueji4efg1zzqyh-6aqv-809000-6101-0en00-0_354x354.png",
    "url": "https://www.cfmoto-official.hu/hu/motorkerekpar-tartozekok-hasznos/cfmoto-450mt-high-fender-zephyr-blue-Bzg",
+   "category": "motorkerekpar-tartozekok-hasznos"
+  },
+  {
+   "name": "CFMOTO 450MT Heated Grips Assy",
+   "sku": "6AQV-800300-6000",
+   "price_huf": 43360,
+   "available": "InStock",
+   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189898/x1-jpg-rrtc1-1747929976_354x354.jpg",
+   "url": "https://www.cfmoto-official.hu/hu/motorkerekpar-tartozekok-hasznos/cfmoto-450mt-heated-grips-assy189898",
    "category": "motorkerekpar-tartozekok-hasznos"
   },
   {
@@ -468,15 +468,6 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/182976/x1-jpg-yuxnc-1719504157_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/vedorudak/cfmoto-450mt-lower-bumper-grey",
-   "category": "vedorudak"
-  },
-  {
-   "name": "250SR Crashbar",
-   "sku": "6KMV-801200-8000",
-   "price_huf": 29920,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189809/6unphvxe4cse7at-0c2a340c725cdbd3527fd9c5af999c37-0_354x354.jpg",
-   "url": "https://www.cfmoto-official.hu/hu/vedorudak/250sr-crashbar189809",
    "category": "vedorudak"
   },
   {
