@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-09",
+ "scraped_at": "2026-12-14",
  "source": "https://www.cfmoto-official.hu/hu/motorkerekpar-kiegeszitok",
  "items": [
   {
@@ -822,15 +822,6 @@
    "category": "hasznos-motoros-cikkek"
   },
   {
-   "name": "Heat sink guard 450 NK / SR / SR-S",
-   "sku": "6AQV-801000-1000",
-   "price_huf": 9750,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189938/av35aids0fb2ri1-d17ae95caf0dd75d8f2fd14dc267ed0e_354x354.png",
-   "url": "https://www.cfmoto-official.hu/hu/hasznos-motoros-cikkek/heat-sink-guard-450-nk-sr-sr-s189938",
-   "category": "hasznos-motoros-cikkek"
-  },
-  {
    "name": "Side stand enlarger 700CL-X",
    "sku": "6GUV-802100-6000",
    "price_huf": 9750,
@@ -1125,15 +1116,6 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189790/usk9o28ejm8n72q-44c07ce63ab4a8761a95ac7f8c47c692-0_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/hasznos-motoros-cikkek/fuel-tank-cover-250nk-300nk-250sr-300sr-250-300cl-x189790",
-   "category": "hasznos-motoros-cikkek"
-  },
-  {
-   "name": "High seat 800NK",
-   "sku": "6KWV-807200-1000",
-   "price_huf": 19830,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189928/im5powkdz4xhvoq-1a402266643688be44158cbdbaa07a3f_354x354.jpg",
-   "url": "https://www.cfmoto-official.hu/hu/hasznos-motoros-cikkek/high-seat-800nk189928",
    "category": "hasznos-motoros-cikkek"
   },
   {
@@ -2010,6 +1992,15 @@
    "category": "motoros-dobozok-es-taskak"
   },
   {
+   "name": "ZEEHO rear box bracket AE6",
+   "sku": "FB6V-801030-1000",
+   "price_huf": 23200,
+   "available": "InStock",
+   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189851/av6fxk8tkjde2t2-8fb1b797f1c6f53bd1e4e413b0078999_354x354.jpg",
+   "url": "https://www.cfmoto-official.hu/hu/motoros-dobozok-es-taskak/zeeho-rear-box-bracket-ae6189851",
+   "category": "motoros-dobozok-es-taskak"
+  },
+  {
    "name": "CFMOTO 450 / 700 / 800MT / 800MT-X topcase mounting kit (old code)",
    "sku": "6WWV-803200-5000",
    "price_huf": 34360,
@@ -2043,6 +2034,15 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189819/vrmflyxrac88zej-23641b425d15e2767d31e151fd97666e-0_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/motoros-dobozok-es-taskak/lh-canvas-side-bag-250-300cl-x189819",
+   "category": "motoros-dobozok-es-taskak"
+  },
+  {
+   "name": "Case Bracket Set 800MT-X / 1000MT-X",
+   "sku": "6WWV-803000-8000",
+   "price_huf": 50090,
+   "available": "InStock",
+   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189915/x1-jpg-5fa1g-1748245504_354x354.jpg",
+   "url": "https://www.cfmoto-official.hu/hu/motoros-dobozok-es-taskak/case-bracket-set-800mtx189915",
    "category": "motoros-dobozok-es-taskak"
   },
   {
@@ -2403,24 +2403,6 @@
    "available": "InStock",
    "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/187571/x1-jpg-9x6mw-1739364670_354x354.jpg",
    "url": "https://www.cfmoto-official.hu/hu/szelvedok-es-szelterelok/tinted-windshield-450cl-c",
-   "category": "szelvedok-es-szelterelok"
-  },
-  {
-   "name": "Clear windshield 250SR / 300SR",
-   "sku": "6KMV-805101-8000",
-   "price_huf": 23200,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189803/ahurmwykbulj9v2-babb829dc4cc55c6e4ee52d39e1afcbc-0_354x354.jpg",
-   "url": "https://www.cfmoto-official.hu/hu/szelvedok-es-szelterelok/clear-windshield-250sr-300sr189803",
-   "category": "szelvedok-es-szelterelok"
-  },
-  {
-   "name": "Dark windshield 250SR / 300SR",
-   "sku": "6KMV-805101-8000",
-   "price_huf": 23200,
-   "available": "InStock",
-   "image": "https://www.cfmoto-official.hu/storage/transformed_images/product/189804/emdwynvojg5eau3-27791f5f5908b80f792cbc078d4d6cf2-0_354x354.jpg",
-   "url": "https://www.cfmoto-official.hu/hu/szelvedok-es-szelterelok/dark-windshield-250sr-300sr189804",
    "category": "szelvedok-es-szelterelok"
   },
   {
